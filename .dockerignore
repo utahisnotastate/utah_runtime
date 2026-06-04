@@ -1,0 +1,15 @@
+.git
+.github
+docs
+**/__pycache__
+*.pyc
+.venv
+venv
+.env
+.env.*
+*.md
+!README.md
+tests
+examples
+*.state
+.utah_exec_*

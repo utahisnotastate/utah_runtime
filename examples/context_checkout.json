@@ -1,0 +1,6 @@
+{
+  "cart": ["widget_a", "widget_b"],
+  "user_id": "user_23",
+  "total": 149.99,
+  "transaction_id": "txn_omega_001"
+}

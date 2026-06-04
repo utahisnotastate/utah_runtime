@@ -1,0 +1,20 @@
+[project]
+name = "utah-runtime"
+version = "0.1.0"
+description = "Universal Task and Application Handler — secure JS runtime with Lazarus auto-heal and semantic APIs"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn[standard]>=0.27.0",
+    "pydantic>=2.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/utahisnotastate/utah_runtime"
+Repository = "https://github.com/utahisnotastate/utah_runtime"
+Issues = "https://github.com/utahisnotastate/utah_runtime/issues"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
